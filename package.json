@@ -1,0 +1,30 @@
+{
+  "name": "api-utn-films",
+  "version": "1.0.0",
+  "description": "API REST para gestionar películas con Node.js, Express, MongoDB y autenticación JWT",
+  "main": "./src/index.js",
+  "scripts": {
+    "start": "node ./src/index.js",
+    "dev": "node --watch ./src/index.js"
+  },
+  "keywords": [
+    "node",
+    "express",
+    "mongodb",
+    "mongoose",
+    "jwt",
+    "api",
+    "javascript"
+  ],
+  "type": "module",
+  "dependencies": {
+    "bcryptjs": "^3.0.2",
+    "cors": "^2.8.6",
+    "dotenv": "^16.4.7",
+    "express": "^5.1.0",
+    "jsonwebtoken": "^9.0.2",
+    "mongoose": "^8.12.1",
+    "nodemailer": "^6.10.0",
+    "zod": "^3.24.2"
+  }
+}
